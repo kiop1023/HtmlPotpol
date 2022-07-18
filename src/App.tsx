@@ -1,26 +1,19 @@
 import React from 'react';
-import logo from './logo.svg';
-import './App.css';
-
-function App() {
-  return (
-    <div className="App">
-      <header className="App-header">
-        <img src={logo} className="App-logo" alt="logo" />
-        <p>
-          Edit <code>src/App.tsx</code> and save to reload.
-        </p>
-        <a
-          className="App-link"
-          href="https://reactjs.org"
-          target="_blank"
-          rel="noopener noreferrer"
-        >
-          Learn React
-        </a>
-      </header>
-    </div>
+import logo from './img/logo.svg';
+import styled from 'styled-components';
+import Ptwo from './top/Ptwo';
+import Logoblue from './img/Logoblue.svg';
+import Oneback from './top/Oneback';
+import Pos from './top/Pos';
+import Grap from './top/Grap';
+import { Route , Routes  } from 'react-router-dom';
+import { render } from '@testing-library/react';
+import { BrowserRouter } from "react-router-dom";
+import Page from './top/Page';
+function App()
+ {
+    return (
+      <Page />
   );
 }
-
 export default App;

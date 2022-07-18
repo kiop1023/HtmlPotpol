@@ -1,0 +1,25 @@
+    import React, { useState, useEffect } from 'react';
+    import moment from 'moment';
+    function ClockContainer() {
+    let timer: any = null;
+    const [time, setTime] = useState(moment());
+    useEffect(() => {
+        timer = setInterval(() => {
+        setTime(moment());
+        }, 1000);
+        return () => {
+        clearInterval(timer);
+        };
+    }, []);
+
+    return (
+        <div style={{display:'flex' , width :'200px'}}>
+        <div className="neon pink" style={{ fontFamily: 'alarm_clock' }}>
+            {time.format('YYYY.MM.DD일   ')}
+        </div>
+        <div className="neon blue"> {time.format('HH시mm분ss초')}</div>
+        </div>
+    );
+    }
+
+    export default ClockContainer;
